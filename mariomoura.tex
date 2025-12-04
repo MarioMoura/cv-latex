@@ -172,11 +172,7 @@
 	\hspace{1pt} $|$
 	\showgithub
 \end{center}
-\begin{center}
-	\vspace{-8pt}
-	\showgpg
-	\hspace{1pt} $|$
-	\showwebsite
+\begin{center} \vspace{-8pt} \showgpg \hspace{1pt} $|$ \showwebsite
 \end{center}
 
 %-----------EXPERIENCE-----------
@@ -184,37 +180,48 @@
 \resumeSubHeadingListStart
 
 \resumeSubheading
-{DevOps Engineer}{\redactifanon{Oct 2023 -- Present}{Some Time}}
-{\redactifanon{Metaltoad}{Nowhere}}{\redactifanon{ Portland, Oregon (Remote)}{Some city}}
+{Lead DevOps Engineer}{\redactifanon{Oct 2025 -- Present}{Some Time}}
+{\redactifanon{LucraSports (Full-time)}{Nowhere}}{\redactifanon{ New York, NY (Remote)}{Some city}}
 \resumeItemListStart
-%\resumeItem{Hardening the security of dozens of CI/CD pipelines by utilizing OAuth-based authentication methods.}
+\resumeItem{Led infrastructure migration from legacy CDK/CloudFormation to Terraform across multiple environments.}
+\resumeItem{Designed real-time data pipeline from Aurora PostgreSQL to Redshift with dbt transformations.}
+\resumeItem{Managed large-scale Lambda deployments with OIDC-based GitHub Actions CI/CD.}
+\resumeItem{Implemented CloudWatch dashboards, alarms, and OpsGenie integration for incident management.}
+\resumeItemListEnd
+
+\resumeSubheading
+{DevOps Engineer}{\redactifanon{Oct 2025 -- Present}{Some Time}}
+{\redactifanon{Metaltoad (Contractor)}{Nowhere}}{\redactifanon{ Portland, Oregon (Remote)}{Some city}}
+\resumeItemListStart
+\resumeItem{Built event-driven audio pipeline with Lambda, MediaConvert, and EventBridge supporting Dolby Atmos and DRM.}
+\resumeItem{Deployed live streaming platform using MediaLive, MediaPackage v2, and MediaConnect with automated failover.}
+\resumeItem{Implemented multi-client white-label OTT platform with cross-account CDK deployments.}
+\resumeItem{Configured multi-cloud CDN using Alibaba Cloud and CloudFront via Terraform for global distribution.}
+\resumeItem{Implementing multi-CDN failover using NS1 for high profile artists.}
+\resumeItemListEnd
+
+\resumeSubheading
+{DevOps Engineer}{\redactifanon{Oct 2023 -- Oct 2025}{Some Time}}
+{\redactifanon{Metaltoad (Full-time)}{Nowhere}}{\redactifanon{ Portland, Oregon (Remote)}{Some city}}
+\resumeItemListStart
+\resumeItem{Hardening the security of dozens of CI/CD pipelines by utilizing OAuth-based authentication methods.}
 %\resumeItem{Handling multi-stage deployments on Akamai, ensuring proper testing.}
-\resumeItem{Developing automatic CDN cache clearing procedures based on content using headless CMSes.}
+\resumeItem{Setting up Grafana, Prometheus, Loki and Promtail stacks using Ansible and Docker.}
+%\resumeItem{Developing automatic CDN cache clearing procedures based on content using headless CMSes.}
+%\resumeItem{Implementing centralized management of backups using AWS Backup.}
+%\resumeItem{RDS management of read-replicas and failovers using Terraform.}
 \resumeItem{Handling Automatic issuance of x509 certificates for Akamai and Cloudfront.}
 \resumeItem{Implementing distributed deployments of common CMSs, like Wordpress and Craft.}
 \resumeItem{Using Ansible to configure multiple Linux machines, ensuring security and monitoring.}
 \resumeItem{Building from the ground up highly available and
 scalable Nextjs Infrastructure for $\sim$200,000 users.}
-\resumeItem{Making the creation of API endpoints effortless for
-the backend team by using Terraform Modules and OpenAPI.}
-
-\resumeItem{Building a Highly available private registry for
-  common Terraform modules to distribute them across dozens of
-clients.}
 \resumeItem{Handling cache purging strategies for CDNs under considerable load ($\sim$200.000 users) using Akamai and Cloudfront.}
-\resumeItem{Programming multiple scripts to automatically collect
-relevant SOC2 data.}
 \resumeItem{Designing and implementing distributed workloads
 using Docker and ECS.}
-\resumeItem{Reduce operational costs and availability of AWS Elemental Pipelines.}
-\resumeItem{Managing Linux boxes for multiple users to
-collaborate following specific company standards.}
 \resumeItem{Load Testing highly available sites, reaching more
 than 200.000+ users.}
 \resumeItem{Reduced RDS costs for non-production environments by
 49\%.}
-\resumeItem{Configured auto-scaling website to handle major
-climatic event: Hurricane Milton.}
 \resumeItemListEnd
 
 \resumeSubheading
@@ -271,12 +278,19 @@ subscribed clients.}
 isolated credentials.}
 \resumeItemListEnd
 
-\resumeProjectHeading {OIDC Terraform Bootstraper}{Bash, Cloudformation, S3, GitHub Actions}{Jun 2023 -- Present}
+%\resumeProjectHeading {OIDC Terraform Bootstraper}{Bash, Cloudformation, S3, GitHub Actions}{Jun 2023 -- Present}
+%\resumeItemListStart
+%\resumeItem{Authenticates to AWS without the need for storing hard credentials.}
+%\resumeItem{Tool to bootstrap Terraform pipelines securely.}
+%\resumeItem{Enables Engineers to quickly onboard new clients.}
+%\resumeItem{Enabled the standardization of all pipelines.}
+%\resumeItemListEnd
+
+\resumeProjectHeading {\underline{\href{https://servusdei.org}{ServusDei}}}{Go, JavaScript, Ansible, Terraform, Nginx}{Oct 2025 -- Present}
 \resumeItemListStart
-\resumeItem{Authenticates to AWS without the need for storing hard credentials.}
-\resumeItem{Tool to bootstrap Terraform pipelines securely.}
-\resumeItem{Enables Engineers to quickly onboard new clients.}
-\resumeItem{Enabled the standardization of all pipelines.}
+\resumeItem{Free management platform for soup kitchens and religious organizations serving vulnerable populations.}
+\resumeItem{Full-stack application with Go backend, vanilla JavaScript frontend, and in-house JWT authentication.}
+\resumeItem{Automated deployment with Ansible, Nginx reverse proxy, and S3 backups.}
 \resumeItemListEnd
 
 %\resumeProjectHeading {Packit6}{C, Makefile}{Jan 2021 -- Dec 2021}
@@ -352,6 +366,7 @@ Professional}{Technology}{Apr 2024}{Apr 2027}
       \resumeSkills{IaC}{Terraform, CDK, Cloudformation,
       OpenTofu, Ansible, Packer}
       \resumeSkills{Other}{Grafana, Loki, Prometheus, Nginx, Promtail}
+      \resumeSkills{AWS Services}{VPC, S3, EC2, ECS, SSM, IAM, Lambda, APIGateway, Cloudfront, WAF, RDS}
     }
 \end{itemize}
 
