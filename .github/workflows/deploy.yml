@@ -1,0 +1,39 @@
+name: Deploy CV
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - mariomoura.tex
+      - .github/workflows/deploy.yml
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build PDF
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: mariomoura.tex
+
+      - name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::535745749197:role/oidc-deploy
+          aws-region: sa-east-1
+
+      - name: Upload to S3
+        run: >
+          aws s3 cp mariomoura.pdf s3://cv.mariomoura.com/mariomoura.pdf
+          --content-type application/pdf
+          --cache-control max-age=3600
+
+      - name: Invalidate CloudFront
+        run: aws cloudfront create-invalidation --distribution-id E1TUW2FPJYO66S --paths /mariomoura.pdf
