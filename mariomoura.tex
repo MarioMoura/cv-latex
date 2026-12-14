@@ -188,12 +188,13 @@
 {\redactifanon{LucraSports via Insight Global (Full-time)}{Nowhere}}{\redactifanon{ New York, NY (Remote)}{Some city}}
 \resumeItemListStart
 \resumeItem{Led full infrastructure migration from CDK/CloudFormation to Terraform, resolving long-standing environment drift and hardcoded dependencies that caused recurring outages, improving uptime and reducing infrastructure costs.}
-\resumeItem{Migrated the analytics pipeline to Terraform, improved monitoring and reliability of the CDC replication to Redshift, built custom ELT pipelines for vendor data integration, and fixed multi-region failover across the stack.}
-\resumeItem{Redesigned GitHub Actions CI/CD across the platform: consolidated legacy pipelines into a release-based deployment flow with manual approval gates, reusable test workflows, matrix builds across dev environments, and layer/build caching with parallel builds.}
-\resumeItem{Migrated dbt analytics workloads to Docker on AWS Batch with GitHub Actions release workflows, and remediated security-flagged dependencies as part of SOC2 compliance.}
+\resumeItem{Took over the infrastructure of an acquired reality-TV fantasy app and migrated production from hand-built Elastic Beanstalk to Terraform-managed ECS Fargate with encrypted Aurora, TLS Valkey, OIDC CI/CD with immutable image tags, and a rehearsed snapshot and DNS cutover.}
+\resumeItem{Built calendar-driven autoscaling: a Python Lambda reads tagged events from a shared Google Calendar and pre-scales Aurora, Hasura, and API tasks on both platforms ahead of TV air times and pushes to 400k devices, replacing manual late-night pre-warming.}
+\resumeItem{Led incident response and RCAs for push-notification surges up to 50k req/min, adding read replicas, horizontal Hasura scaling, and latency and Sidekiq queue-based autoscaling; after pre-scaling, a push to 368k users ran with zero errors.}
+\resumeItem{Migrated the analytics pipeline to Terraform and dbt to Docker on AWS Batch, improved reliability of the CDC replication to Redshift, built custom ELT pipelines for vendor data, and fixed multi-region failover.}
+\resumeItem{Redesigned GitHub Actions CI/CD across the platform: consolidated legacy pipelines into a release-based deployment flow with manual approval gates, reusable test workflows, ECS canary deployments with alarm-based rollback, and layer/build caching with parallel builds.}
 \resumeItem{Built observability platform from scratch with Prometheus, Grafana dashboards as code, and OpenTelemetry collectors, and integrated CloudWatch and EventBridge alerts into OpsGenie/JSM for incident routing.}
-\resumeItem{Migrated unmanaged EC2 instances to Ansible-based configuration management with multi-environment support, replacing manual server setup and reducing configuration drift.}
-\resumeItem{Standardized secrets management across environments and migrated Hasura access to SSO, eliminating shared credentials and inconsistent configurations between accounts.}
+\resumeItem{Replaced manual EC2 setup with Ansible configuration management, standardized secrets across environments, and moved Hasura access to SSO, eliminating shared credentials.}
 \resumeItem{Automated tenant provisioning so the sales team could spin up new tenant infrastructure on demand, eliminating manual DevOps involvement in onboarding.}
 \resumeItemListEnd
 
@@ -206,11 +207,9 @@
 \resumeItem{Deployed Rails application on ECS Fargate with auto-scaling, zero-downtime deployments, and CloudWatch alarms for CPU, memory, RDS, Redis, and ALB metrics.}
 \resumeItem{Implemented multi-CDN failover with NS1 DNS health checks, CloudFront, and Fastly using Terraform with 30-second TTL for rapid switchover.}
 \resumeItem{Built VOD and audio-only transcoding pipelines with Lambda, MediaConvert, and EventBridge, enabling on-demand content delivery alongside live streams.}
-\resumeItem{Built private Terraform registry (Terralist) on ECS serving dozens of clients with SEMVER-versioned modules, GitHub OAuth, and automated credential rotation via EventBridge.}
-\resumeItem{Created 10+ reusable Terraform modules (Lambda with ADOT/X-Ray, ECS, OpenNext, cache purge, redirects) adopted across the organization.}
+\resumeItem{Built a private Terraform registry (Terralist) on ECS serving dozens of clients, and 10+ reusable Terraform modules (Lambda with ADOT/X-Ray, ECS, OpenNext, cache purge) adopted across the organization.}
 \resumeItem{Built ML security analytics platform: 50+ Python Lambda functions, SageMaker IPInsights, Step Functions pipelines, DynamoDB, Cognito with Google SSO, and QuickSight dashboards.}
 \resumeItem{Deployed serverless Next.js for a major awards ceremony platform using OpenNext on Lambda, with cross-account Route53 DNS management.}
-\resumeItem{Designed Neptune graph database backend and Rekognition image moderation for a social matching platform.}
 \resumeItem{Hardened CI/CD pipelines with OIDC authentication, eliminating long-lived credentials across all client projects.}
 \resumeItem{Load tested sites to 200,000+ concurrent connections using distributed Locust across 4 AWS regions.}
 \resumeItemListEnd
